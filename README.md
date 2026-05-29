@@ -130,6 +130,9 @@ screenshots of:
 
 ---
 
+## DEMO VIDEO
+<video controls src="T1_demo.mp4" title="Title">DEMO OF CALCULATOR</video>
+
 ## Author
 
 Developed by ANET COLIN ROCKEY
